@@ -1,0 +1,4 @@
+bookmarks.db
+.coverage
+__pycache__/
+venv/
